@@ -1,0 +1,13 @@
+{
+  "temperature": 1.2525430917739868,
+  "val_ece_before": 0.015554539428212595,
+  "val_ece_after": 0.015198550484239508,
+  "test_ece_before": 0.027995042907775224,
+  "test_ece_after": 0.025912097193080012,
+  "val_brier_before": 0.014882806047728589,
+  "val_brier_after": 0.014933256986581045,
+  "test_brier_before": 0.03491779024163188,
+  "test_brier_after": 0.034094310955617546,
+  "ece_bins": 15,
+  "val_source": "internal_val_from_train"
+}

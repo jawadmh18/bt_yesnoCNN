@@ -1,0 +1,8 @@
+{
+  "balanced_threshold": 0.663,
+  "balanced_best_f1_val": 0.9881235103925164,
+  "high_sens_threshold": 0.9500000000000001,
+  "high_sens_target_recall": 0.95,
+  "val_fraction_from_train": 0.2,
+  "seed": 42
+}

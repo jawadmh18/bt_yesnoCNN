@@ -1,0 +1,34 @@
+{
+  "created_at": "20260519_171805",
+  "project_root": "/Users/jawad/PycharmProjects/bt_yesno",
+  "deliverables_folder": "/Users/jawad/PycharmProjects/bt_yesno/output/deliverables_20260519_171805",
+  "auc": {
+    "internal_val_pr_auc": 0.9980297292809238,
+    "internal_val_roc_auc": 0.9978004535147393,
+    "test_pr_auc": 0.989535355221358,
+    "test_roc_auc": 0.9886864197530865
+  },
+  "thresholds_chosen_on_val": {},
+  "test_metrics_balanced": {
+    "threshold": 0.337,
+    "tp": 434,
+    "tn": 431,
+    "fp": 19,
+    "fn": 16,
+    "precision": 0.9580573951223387,
+    "recall_sensitivity": 0.9644444444230124,
+    "specificity": 0.9577777777564939,
+    "f1": 0.9612403050562848
+  },
+  "test_metrics_high_sensitivity": {
+    "threshold": 0.9390000000000001,
+    "tp": 404,
+    "tn": 441,
+    "fp": 9,
+    "fn": 46,
+    "precision": 0.9782082324218351,
+    "recall_sensitivity": 0.8977777777578272,
+    "specificity": 0.9799999999782222,
+    "f1": 0.9362688246514558
+  }
+}

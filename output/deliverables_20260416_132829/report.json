@@ -1,0 +1,38 @@
+{
+  "auc": {
+    "internal_val_pr_auc": 0.9985868275943477,
+    "internal_val_roc_auc": 0.9984807256235828,
+    "test_pr_auc": 0.9954882604195509,
+    "test_roc_auc": 0.9952592592592593
+  },
+  "thresholds_chosen_on_internal_val": {
+    "balanced_threshold": 0.663,
+    "balanced_best_f1_val": 0.9881235103925164,
+    "high_sens_threshold": 0.9500000000000001,
+    "high_sens_target_recall": 0.95,
+    "val_fraction_from_train": 0.2,
+    "seed": 42
+  },
+  "test_metrics_balanced": {
+    "threshold": 0.663,
+    "tp": 438,
+    "tn": 432,
+    "fp": 18,
+    "fn": 12,
+    "precision": 0.9605263157684095,
+    "recall_sensitivity": 0.9733333333117037,
+    "specificity": 0.9599999999786667,
+    "f1": 0.9668874121974183
+  },
+  "test_metrics_high_sensitivity": {
+    "threshold": 0.9500000000000001,
+    "tp": 434,
+    "tn": 438,
+    "fp": 12,
+    "fn": 16,
+    "precision": 0.9730941703817692,
+    "recall_sensitivity": 0.9644444444230124,
+    "specificity": 0.9733333333117037,
+    "f1": 0.9687499949784758
+  }
+}
